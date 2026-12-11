@@ -9,3 +9,6 @@
 # Python
 __pycache__/
 .venv/
+# CAD build output (regenerate with: uv run python cad/build.py cad/out)
+cad/out/
+.venv/

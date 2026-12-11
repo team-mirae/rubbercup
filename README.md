@@ -15,14 +15,26 @@ Concept page: https://claude.ai/artifact/871bvnRCLAgnjDsgdZubYr ("Golden Switch 
 | Weights | 30 / 35 / 45 / 55 gf, by dome only |
 
 ## Variants
-- **rubbercup-H**: magnet only, for Hall-effect boards. Feel-tuning platform.
-- **rubbercup-L**: low-preload leaf contact, works on any MX hotswap board.
-- **rubbercup-R**: magnet + sub-miniature reed, leads formed into the two pins.
+- **rubbercup-H**: magnet only, for Hall-effect boards. Feel-tuning platform. Modelled (v0).
+- **rubbercup-L**: low-preload leaf contact, works on any MX hotswap board. Modelled (v0).
+- **rubbercup-R**: magnet + sub-miniature reed, leads formed into the two pins. Not modelled yet.
 
 See `docs/proposals.md` for the reasoning and build plan.
 
+![rubbercup-L section at rest](docs/img/L_sec_x-1.0_rest.png)
+
+## Build the models
+```
+uv sync
+cd cad && uv run python check.py && uv run python build.py out
+```
+STEP/STL land in `cad/out/` (not committed). Details in `cad/README.md`.
+
 ## Layout
-- `docs/`: proposals, decisions, notes
+- `cad/`: parametric models, checks, exporter, renderer
+- `docs/`: proposals, licensing, renders (`docs/img/`)
 - `rig/`: force–displacement test rig (hardware + logging code)
 - `data/curves/`: measured force curves (CSV, format in its README)
-- `cad/`: housing, slider, dome and mould CAD
+
+## License
+Apache-2.0, see `LICENSE`. Dependency audit in `docs/licensing.md`.

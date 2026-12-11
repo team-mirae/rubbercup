@@ -1,0 +1,16 @@
+[project]
+name = "rubbercup"
+version = "0.1.0"
+description = "Topre-feel keyboard switch in a Cherry MX two-pin hotswap package"
+requires-python = ">=3.12"
+license = "Apache-2.0"
+dependencies = [
+  "build123d",
+  "pillow",
+]
+
+[dependency-groups]
+dev = ["pip-licenses"]
+
+[tool.uv]
+package = false
