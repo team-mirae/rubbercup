@@ -1,0 +1,12 @@
+{
+  "counts_per_gf": -8600.0,
+  "compliance_mm_per_gf": 0.0,
+  "delay_ms": 25.0,
+  "lost_motion_mm": 0.0,
+  "steps_per_mm": 1600.0,
+  "contact_gf": 0.5,
+  "hall_mv_per_count": 0.8058608058608059,
+  "notes": {
+    "about": "Placeholder values. cal-force and cal-compliance write rig/host/calibration.json."
+  }
+}

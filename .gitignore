@@ -12,3 +12,8 @@ __pycache__/
 # CAD build output (regenerate with: uv run python cad/build.py cad/out)
 cad/out/
 .venv/
+# Force rig: build output and per-rig state
+rig/cad/out/
+rig/firmware/sim/build/
+rig/host/calibration.json
+rig/host/state.json
