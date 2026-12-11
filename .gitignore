@@ -1,0 +1,11 @@
+# OS / editors
+.DS_Store
+*.swp
+# CAD backups and temp files
+*.FCBak
+*.FCStd1
+*.bak
+*~lock*
+# Python
+__pycache__/
+.venv/
