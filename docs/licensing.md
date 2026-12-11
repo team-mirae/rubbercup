@@ -1,8 +1,8 @@
 # Licensing
 
-rubbercup (design sources, generated models, docs) is licensed under **Apache-2.0**
-(`LICENSE`). Apache-2.0 was picked over MIT for its explicit patent grant, which
-matters for a hardware design. Switching to MIT is a one-file change as long as
+rubbercup (design sources, generated models, docs) is Copyright 2026 Mirae Research
+and licensed under **Apache-2.0** (`LICENSE`, `NOTICE`). Apache-2.0 was picked over
+MIT for its explicit patent grant, which matters for a hardware design. Switching to MIT is a one-file change as long as
 every contributor so far agrees.
 
 ## What is published vs. what is tooling

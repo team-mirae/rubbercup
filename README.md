@@ -37,4 +37,7 @@ STEP/STL land in `cad/out/` (not committed). Details in `cad/README.md`.
 - `data/curves/`: measured force curves (CSV, format in its README)
 
 ## License
-Apache-2.0, see `LICENSE`. Dependency audit in `docs/licensing.md`.
+Copyright 2026 Mirae Research.
+
+Licensed under the Apache License, Version 2.0. See `LICENSE` and `NOTICE`.
+Dependency audit in `docs/licensing.md`.

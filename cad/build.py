@@ -1,3 +1,4 @@
+# SPDX-FileCopyrightText: 2026 Mirae Research
 # SPDX-License-Identifier: Apache-2.0
 """Build rubbercup-L and rubbercup-H: STEP + STL per part, assembly STEP,
 review renders. Usage: python build.py [outdir]"""

@@ -1,3 +1,4 @@
+# SPDX-FileCopyrightText: 2026 Mirae Research
 # SPDX-License-Identifier: Apache-2.0
 """rubbercup part geometry (build123d).
 
